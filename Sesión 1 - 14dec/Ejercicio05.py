@@ -1,0 +1,6 @@
+palabra = input("Ingrese una palabra: ")
+print(palabra)
+mayusculas = print(palabra.upper())
+longitud = print(len(palabra))
+primeraLetra = print(palabra[0])
+ultimaLetra = print(palabra[-1])

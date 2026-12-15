@@ -1,0 +1,7 @@
+primerNum = int(input("Ingrese el primer número: "))
+segundoNum = int(input("Ingrese el segundo número: "))
+print("Suma: " + str(primerNum + segundoNum))
+print("Resta: " + str(primerNum - segundoNum))
+print("Producto: " + str(primerNum * segundoNum))
+print("División: " + str(primerNum / segundoNum))
+print("División Entera: " + str(primerNum // segundoNum))   
